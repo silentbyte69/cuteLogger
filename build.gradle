@@ -1,0 +1,22 @@
+plugins {
+    id 'java-library'
+}
+
+group = 'moscow.cuteslavicboy.cutelogger'
+version = '1.0-SNAPSHOT'
+
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+}
+
+jar {
+    manifest {
+        attributes 'Main-Class': 'moscow.cuteslavicboy.cutelogger.Logger'
+    }
+}
